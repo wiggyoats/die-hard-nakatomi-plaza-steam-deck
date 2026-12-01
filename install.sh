@@ -106,6 +106,8 @@ step "Fixing the startup hang (cshell.dll in Nakatomi3.rez)"
 python3 "$HERE/tools/patch_cshell.py" "$rez3"
 step "Fixing the input loop that leaves the screen black (lithtech.exe)"
 python3 "$HERE/tools/patch_lithtech.py" "$GAME/lithtech.exe"
+step "Fixing the crash after the Takagi cutscene (Object.lto in Nakatomi3.rez)"
+python3 "$HERE/tools/patch_object.py" "$rez3"
 step "Setting ${RES} and the default controls"
 python3 "$HERE/tools/make_config.py" "$GAME" "${RES%x*}" "${RES#*x}"
 
