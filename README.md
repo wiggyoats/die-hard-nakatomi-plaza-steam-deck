@@ -53,6 +53,8 @@ The script will:
 
 Every file it changes is backed up next to the original (`*.orig`, `*.v100`, `*.before-deck`).
 
+**Installed an earlier version?** Run it again with `--no-shortcut`, e.g. `./install.sh --no-shortcut ~/Games/"Die Hard Nakatomi Plaza"`. Patches that are already applied are skipped, the new one is added, and Steam isn't touched. It does reset the key bindings to the game's defaults.
+
 Then go back to Gaming Mode, open the game's **Controller settings** and pick **Keyboard (WASD) and Mouse**:
 
 | Deck | Game |
